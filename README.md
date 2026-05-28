@@ -1,11 +1,12 @@
 # AI PDF Chat Assistant
 
-A full-stack AI web app that lets users chat with an AI assistant and upload PDFs for context-aware answers.
+This is a simple full-stack AI web application that allows users to chat with an AI assistant and upload PDF files for context-aware answers.
 
 ## Features
-- Chat with OpenAI API
-- Upload PDF files
-- Ask questions about documents
+- Chat with AI using OpenAI API
+- Upload PDF documents
+- Ask questions about uploaded files
+- Real-time responses
 
 ## Tech Stack
 - Next.js
@@ -13,6 +14,6 @@ A full-stack AI web app that lets users chat with an AI assistant and upload PDF
 - OpenAI API
 - Tailwind CSS
 
-## Run Locally
+## How to Run
 npm install
 npm run dev
